@@ -4,7 +4,7 @@
 
 > 没有 NAS？看 [Cloudflare Workers + D1 一键部署](https://github.com/dex2oat/hos-sync)。
 
-## 1. 新建 `compose.yaml`（无需 `.env`）
+## 1. 新建 `compose.yaml`
 
 创建独立目录，保存以下内容为 `compose.yaml`，填写一个 ≥8 位的随机 `HOS_ADMIN_PASSWORD`。
 

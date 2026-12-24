@@ -21,7 +21,7 @@
 
 ## 方式二：NAS / VPS Docker
 
-只需一个 [`docker/compose.yaml`](docker/compose.yaml)（无需 `.env`），完整步骤见 [`docker/README.md`](docker/README.md)。
+只需一个 [`docker/compose.yaml`](docker/compose.yaml)，完整步骤见 [`docker/README.md`](docker/README.md)。
 
 ---
 
