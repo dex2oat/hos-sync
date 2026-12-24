@@ -1,15 +1,17 @@
 services:
   hos-sync:
-    image: dex2oat/hos-sync-server:0.1.2
+    image: dex2oat/hos-sync-server:latest
     restart: unless-stopped
     ports:
-      - "${HOST_IP:-127.0.0.1}:${HOST_PORT:-8080}:8080"
+      - "127.0.0.1:8080:8080" # 本机反代保留；NAS 局域网访问改成 "你的NAS内网IP:8080:8080"
     volumes:
       - ./data:/data
-    env_file:
-      - .env
     environment:
       HOS_SERVER_EDITION: public
+      HOS_STORAGE_MODE: local
+      HOS_ADMIN_PASSWORD: "" # 首次启动必填（≥8位随机密码）；登录 /admin 后可删掉此行
+      # PUID: 10001 # Unraid 可取消注释改为 99
+      # PGID: 10001 # Unraid 可取消注释改为 100
     logging:
       driver: json-file
       options:
