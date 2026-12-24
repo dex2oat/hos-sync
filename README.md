@@ -1,6 +1,11 @@
-# HosPlayer 自托管云同步 · Cloudflare Workers + D1
+# HosPlayer 自托管云同步
 
-在自己的 Cloudflare 免费账号中一键部署零知识端到端加密（E2EE）的 HosPlayer 云同步服务，无需购买 VPS、无需 NAS、无需绑定信用卡，即可让 **Android** 和 **HarmonyOS** 设备共享同一同步账号。
+零知识端到端加密（E2EE）的 HosPlayer 个人自托管云同步服务，让 **Android** 和 **HarmonyOS** 设备共享同一同步账号。本仓库同时提供两种部署方式：
+
+- **方式一：Cloudflare Workers + D1（本目录）** — 无需服务器或 NAS，免费额度、零绑卡即可部署；国内直连建议绑定自定义域名。
+- **方式二：NAS / VPS Docker（[docker/README.md](docker/README.md)）** — 拉取 `dex2oat/hos-sync-server` 镜像，纯本地 SQLite 存储，支持 SSE 秒级实时推送与局域网直连（含 [compose.yaml](docker/compose.yaml) 和 [.env.example](docker/.env.example)）。
+
+## 方式一：Cloudflare Workers + D1 一键部署
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/dex2oat/hos-sync)
 
