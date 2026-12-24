@@ -3,7 +3,7 @@ services:
     image: dex2oat/hos-sync-server:latest
     restart: unless-stopped
     ports:
-      - "127.0.0.1:8080:8080" # 本机反代保留；NAS 局域网访问改成 "你的NAS内网IP:8080:8080"
+      - "8080:8080"
     volumes:
       - ./data:/data
     environment:

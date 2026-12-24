@@ -6,7 +6,7 @@
 
 ## 1. 新建 `compose.yaml`（无需 `.env`）
 
-创建独立目录，保存以下内容为 `compose.yaml`。把端口里的 `127.0.0.1` 改成你的 NAS 内网 IP（同机反代保留 `127.0.0.1`），并填写一个 ≥8 位的随机 `HOS_ADMIN_PASSWORD`。
+创建独立目录，保存以下内容为 `compose.yaml`，填写一个 ≥8 位的随机 `HOS_ADMIN_PASSWORD`。
 
 ```yaml
 services:
@@ -14,7 +14,7 @@ services:
     image: dex2oat/hos-sync-server:latest
     restart: unless-stopped
     ports:
-      - "127.0.0.1:8080:8080" # NAS 局域网访问改成 "你的NAS内网IP:8080:8080"
+      - "8080:8080"
     volumes:
       - ./data:/data
     environment:
